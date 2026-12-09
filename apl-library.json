@@ -1,20 +1,20 @@
 {
-  "name": "oslo_cache",
-  "package": "oslo.cache",
-  "version": "1.0.0",
-  "title": "مكتبة oslo_cache — مكتبة oslo_cache للغة APL للغة APL",
-  "description": "مكتبة oslo_cache للغة APL. كلمات عربية للغة APL تلف حزمة oslo_cache.",
-  "entry": "oslo_cache_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "oslo.cache"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "oslo_cache"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-oslo_cache"
+ "name": "oslo_cache",
+ "package": "oslo.cache",
+ "version": "1.0.0",
+ "title": "مكتبة oslo_cache للغة APL",
+ "description": "مكتبة oslo_cache للغة APL. كلمات عربية للغة APL تلف حزمة oslo_cache.",
+ "entry": "oslo_cache_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "oslo.cache"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "oslo_cache"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-oslo_cache"
 }
